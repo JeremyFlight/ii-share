@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ti:module xmlns:ti="http://ti.tidev.io" xmlns:android="http://schemas.android.com/apk/res/android">
+	<!--
+		Similar to tiapp.xml, but contains module/platform specific
+		configuration in <iphone> and <android> sections
+	-->
+	<android xmlns:android="http://schemas.android.com/apk/res/android">
+		<manifest>
+			<application>
+				<!-- Hands shared files to other apps (ShareFileProvider.kt). Not exported: apps can only read a file
+				     they've been given permission for through a share -->
+				<provider
+					android:name="uk.co.rubiqa.share.ShareFileProvider"
+					android:authorities="${applicationId}.rubiqashare"
+					android:exported="false"
+					android:grantUriPermissions="true"/>
+			</application>
+		</manifest>
+	</android>
+</ti:module>

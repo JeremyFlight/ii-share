@@ -1,0 +1,19 @@
+#
+# this is your module manifest and used by Titanium
+# during compilation, packaging, distribution, etc.
+#
+version: 1.0.1
+apiversion: 2
+architectures: arm64 x86_64
+mac: true
+description: The system share sheet: share a file from the device to the app the user picks
+author: Rubiqa
+license: MIT
+copyright: Copyright (c) 2026 by Rubiqa
+
+# these should not be edited
+name: share
+moduleid: uk.co.rubiqa.share
+guid: d03c02dd-d74e-4794-8f4c-e6923ad96fb1
+platform: iphone
+minsdk: 14.0.1.GA
